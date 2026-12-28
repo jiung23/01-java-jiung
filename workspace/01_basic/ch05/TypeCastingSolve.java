@@ -7,7 +7,7 @@ public class TypeCastingSolve {
 
         int score = 95;
         // [문제 1] 정수 score를 double 변수 doubleScore에 자동 형변환하여 대입하고 출력하세요.
-        double doubleScore = (double) score; // 이 부분을 수정하세요.
+        double doubleScore =  score; // 이 부분을 수정하세요.
         System.out.println("doubleScore: " + doubleScore); // 95.0
 
         System.out.println("\n=== [문제 2] 강제 형변환 ===");
