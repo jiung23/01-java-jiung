@@ -14,24 +14,22 @@ public class ScannerSolve {
         // 하루님의 총점: 175, 평균: 87.5
 
         // 이곳에 코드를 작성하세요.
-        double aver=0.0;
-        int sum = 0;
-        Scanner scanner1 = new Scanner(System.in);
+        Scanner sc = new  Scanner(System.in);
 
         System.out.print("이름 입력: ");
-        String name = scanner1.nextLine();
+        String name =sc.nextLine();
 
         System.out.print("국어 점수 입력: ");
-        int score1 = scanner1.nextInt();
+        int kor = sc.nextInt();
 
         System.out.print("영어 점수 입력: ");
-        int score2 = scanner1.nextInt();
+        int eng = sc.nextInt();
 
-        sum = score1 + score2;
-        aver = (score1+ score2) /2;
+        int sum =  kor + eng;
+        Double aver = (double) sum/2;
 
-        System.out.printf("다음 결과 - 이름: %s, 총 점수: %d, 평균 %.1f",  name, sum, aver);
+        System.out.printf("%s 님의 총점: %d, 평균: %.1f ", name , sum, aver);
 
-        scanner.close();
+
     }
 }
